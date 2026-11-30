@@ -1,17 +1,16 @@
 <div align="center">
 
-# 观穴 · 3D 东方人体经络穴位图谱
+# 凡医问道· 3D 东方人体经络穴位图谱
 ### GuanXue — Interactive 3D Oriental Human Acupoint & Meridian Atlas
 
-[![Live Demo](https://img.shields.io/badge/🌐_在线交互预览-Live_Demo-2dd4bf?style=for-the-badge)](https://aicuc.github.io/3d-acupoint-atlas/)
+[![Live Demo](https://img.shields.io/badge/🌐_在线交互预览-Live_Demo-2dd4bf?style=for-the-badge)](https://fanyiwendao.github.io/3d-Body/)
 [![Three.js](https://img.shields.io/badge/Three.js-r170_WebGL-f5cc7e?style=for-the-badge&logo=threedotjs&logoColor=white)](https://threejs.org/)
-[![CI](https://img.shields.io/github/actions/workflow/status/aicuc/3d-acupoint-atlas/ci.yml?branch=main&style=for-the-badge&label=CI)](https://github.com/aicuc/3d-acupoint-atlas/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-38bdf8?style=for-the-badge)](LICENSE)
 
 **融合传统中医《内景图》《天圣针灸铜人》美学与现代 WebGL 三维数字解剖的可视化开源图谱**  
 *A modular, zero-build, zero-runtime-dependency 3D interactive atlas of Traditional Chinese Medicine (TCM) meridians and acupoints, built with Vanilla ES Modules & Three.js r170.*
 
-[**👉 点击进入在线 3D 交互图谱 (Live Demo)**](https://aicuc.github.io/3d-acupoint-atlas/) · [**🌟 觉得有用请点右上角 Star 支持！**](https://github.com/aicuc/3d-acupoint-atlas)
+[**👉 点击进入在线 3D 交互图谱 (Live Demo)**](https://fanyiwendao.github.io/3d-Body/)
 
 </div>
 
@@ -19,7 +18,7 @@
 
 ## 📸 预览截图 · Preview
 
-![观穴 3D 东方人体经络穴位图谱预览](assets/preview.png)
+![凡医问道 3D 东方人体经络穴位图谱预览](assets/preview.png)
 
 ---
 
@@ -67,7 +66,7 @@ npm test
 ## 🗂️ 仓库结构 · Repository Structure
 
 ```text
-3d-acupoint-atlas/
+3d-Body/
 ├── .github/
 │   ├── ISSUE_TEMPLATE/          # Bug 反馈与功能建议模板
 │   └── workflows/ci.yml         # GitHub Actions 自动化模块校验与单元测试工作流
